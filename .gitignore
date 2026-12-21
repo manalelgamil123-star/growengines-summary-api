@@ -1,0 +1,6 @@
+.env
+engines-api/
+.venv/
+venv/
+__pycache__/
+*.pyc
